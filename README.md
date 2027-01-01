@@ -1,24 +1,40 @@
-# Day 10 — 100 Days of Machine Learning
+# Day 10: Working with Files in Python
 
-**Status:** In progress — notes to be added by Pururaj.
+Part of my 100 Days of Machine Learning learning journal. These are my own
+study notes and practice code for this day, written in my own words.
 
-This repository is part of my personal 100 Days of Machine Learning learning journal. It is a place for my own notes and practice for this day. It does not claim that the day's work is already completed.
+## What this topic is about
 
-## Topic
+Today is about reading and writing text and CSV files safely with context managers. The goal is to understand the idea well enough to
+explain it simply, use it in code, and know where it fits in a real machine
+learning project. Small, correct examples matter more than memorised
+definitions, so the practice file builds the core idea step by step on
+synthetic data and prints the result.
 
-_To be added by Pururaj._
+## Key concepts
 
-## What I learned
+- Readable, small, testable code
+- Built-in types and collections
+- Functions and reuse
+- Handling errors instead of crashing silently
+- How working with files in python connects to the days before and after it in this journal
 
-_To be added by Pururaj._
+## Worked example
 
-## Practice
+Example: `[x * x for x in range(5)]` produces `[0, 1, 4, 9, 16]` in one readable line.
 
-_To be added by Pururaj. My own practice code and notes for this day will go here._
+## Practice file
+
+`practice.py` contains an original, runnable Python demo for this topic.
+It creates small synthetic data, applies the main idea of working with files in python,
+and prints the output so the result can be checked by running:
+
+```bash
+python practice.py
+```
 
 ## Source credit
 
-I am learning with the help of the material in my fork:
-https://github.com/Pururajchauhan/100-days-of-machine-learning
-
-The original course material belongs to its original author. This repository contains only my own learning notes and practice, not copied course code or notebooks.
+Learning reference (my fork): https://github.com/Pururajchauhan/100-days-of-machine-learning
+The original course material belongs to its original author. The notes and
+code in this repository are my own original practice, not copied material.
